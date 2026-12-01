@@ -1,5 +1,5 @@
 use strict;
-use Test::More tests => 125789;
+use Test::More tests => 125793;
 
 use_ok('Number::ZipCode::JP', 'area');
 
@@ -22481,6 +22481,8 @@ ok($zip->set_number('2770803')->is_valid_number, '千葉県柏市小青田');
 ok($zip->set_number('2770804')->is_valid_number, '千葉県柏市新十余二');
 ok($zip->set_number('2770805')->is_valid_number, '千葉県柏市大青田');
 ok($zip->set_number('2770806')->is_valid_number, '千葉県柏市柏インター東');
+ok($zip->set_number('2770807')->is_valid_number, '千葉県柏市新大青田');
+ok($zip->set_number('2770808')->is_valid_number, '千葉県柏市柏インター西');
 ok($zip->set_number('2770811')->is_valid_number, '千葉県柏市上利根');
 ok($zip->set_number('2770812')->is_valid_number, '千葉県柏市花野井');
 ok($zip->set_number('2770813')->is_valid_number, '千葉県柏市大室');
@@ -87049,7 +87051,7 @@ ok($zip->set_number('7890301')->is_valid_number, '高知県長岡郡大豊町津
 ok($zip->set_number('7890302')->is_valid_number, '高知県長岡郡大豊町葛原(その他)');
 ok($zip->set_number('7890303')->is_valid_number, '高知県長岡郡大豊町川口');
 ok($zip->set_number('7890304')->is_valid_number, '高知県長岡郡大豊町谷');
-ok($zip->set_number('7890305')->is_valid_number, '高知県長岡郡大豊町式岩');
+ok($zip->set_number('7890305')->is_valid_number, '高知県長岡郡大豊町敷岩');
 ok($zip->set_number('7890306')->is_valid_number, '高知県長岡郡大豊町尾生');
 ok($zip->set_number('7890307')->is_valid_number, '高知県長岡郡大豊町穴内');
 ok($zip->set_number('7890311')->is_valid_number, '高知県長岡郡大豊町杉');
@@ -89920,7 +89922,7 @@ ok($zip->set_number('8111362')->is_valid_number, '福岡県福岡市南区長住
 ok($zip->set_number('8111364')->is_valid_number, '福岡県福岡市南区中尾');
 ok($zip->set_number('8111365')->is_valid_number, '福岡県福岡市南区皿山');
 ok($zip->set_number('8112100')->is_valid_number, '福岡県糟屋郡宇美町以下に掲載がない場合');
-ok($zip->set_number('8112100')->is_valid_number, '福岡県糟屋郡須惠町以下に掲載がない場合');
+ok($zip->set_number('8112100')->is_valid_number, '福岡県糟屋郡須恵町以下に掲載がない場合');
 ok($zip->set_number('8112101')->is_valid_number, '福岡県糟屋郡宇美町宇美');
 ok($zip->set_number('8112102')->is_valid_number, '福岡県糟屋郡宇美町炭焼');
 ok($zip->set_number('8112103')->is_valid_number, '福岡県糟屋郡宇美町四王寺坂');
@@ -89930,11 +89932,11 @@ ok($zip->set_number('8112106')->is_valid_number, '福岡県糟屋郡宇美町ひ
 ok($zip->set_number('8112107')->is_valid_number, '福岡県糟屋郡宇美町とびたけ');
 ok($zip->set_number('8112108')->is_valid_number, '福岡県糟屋郡宇美町ゆりが丘');
 ok($zip->set_number('8112109')->is_valid_number, '福岡県糟屋郡宇美町桜原');
-ok($zip->set_number('8112111')->is_valid_number, '福岡県糟屋郡須惠町新原');
-ok($zip->set_number('8112112')->is_valid_number, '福岡県糟屋郡須惠町植木');
-ok($zip->set_number('8112113')->is_valid_number, '福岡県糟屋郡須惠町須惠');
-ok($zip->set_number('8112114')->is_valid_number, '福岡県糟屋郡須惠町上須惠');
-ok($zip->set_number('8112115')->is_valid_number, '福岡県糟屋郡須惠町佐谷');
+ok($zip->set_number('8112111')->is_valid_number, '福岡県糟屋郡須恵町新原');
+ok($zip->set_number('8112112')->is_valid_number, '福岡県糟屋郡須恵町植木');
+ok($zip->set_number('8112113')->is_valid_number, '福岡県糟屋郡須恵町須恵');
+ok($zip->set_number('8112114')->is_valid_number, '福岡県糟屋郡須恵町上須恵');
+ok($zip->set_number('8112115')->is_valid_number, '福岡県糟屋郡須恵町佐谷');
 ok($zip->set_number('8112121')->is_valid_number, '福岡県糟屋郡宇美町平和');
 ok($zip->set_number('8112122')->is_valid_number, '福岡県糟屋郡宇美町明神坂');
 ok($zip->set_number('8112123')->is_valid_number, '福岡県糟屋郡宇美町光正寺');
@@ -89956,7 +89958,7 @@ ok($zip->set_number('8112206')->is_valid_number, '福岡県糟屋郡志免町御
 ok($zip->set_number('8112207')->is_valid_number, '福岡県糟屋郡志免町南里');
 ok($zip->set_number('8112208')->is_valid_number, '福岡県糟屋郡志免町吉原');
 ok($zip->set_number('8112209')->is_valid_number, '福岡県糟屋郡志免町王子');
-ok($zip->set_number('8112221')->is_valid_number, '福岡県糟屋郡須惠町旅石');
+ok($zip->set_number('8112221')->is_valid_number, '福岡県糟屋郡須恵町旅石');
 ok($zip->set_number('8112231')->is_valid_number, '福岡県糟屋郡志免町別府東');
 ok($zip->set_number('8112232')->is_valid_number, '福岡県糟屋郡志免町別府西');
 ok($zip->set_number('8112233')->is_valid_number, '福岡県糟屋郡志免町別府北');
@@ -96874,6 +96876,7 @@ ok($zip->set_number('8700015')->is_valid_number, '大分県大分市新川西');
 ok($zip->set_number('8700016')->is_valid_number, '大分県大分市新川町');
 ok($zip->set_number('8700017')->is_valid_number, '大分県大分市弁天');
 ok($zip->set_number('8700018')->is_valid_number, '大分県大分市豊海');
+ok($zip->set_number('8700019')->is_valid_number, '大分県大分市勢家北町');
 ok($zip->set_number('8700021')->is_valid_number, '大分県大分市府内町');
 ok($zip->set_number('8700022')->is_valid_number, '大分県大分市大手町');
 ok($zip->set_number('8700023')->is_valid_number, '大分県大分市長浜町');
@@ -123214,6 +123217,7 @@ ok($zip->set_number('9902343')->is_valid_number, '山形県山形市城森');
 ok($zip->set_number('9902344')->is_valid_number, '山形県山形市大道端');
 ok($zip->set_number('9902345')->is_valid_number, '山形県山形市富神台');
 ok($zip->set_number('9902346')->is_valid_number, '山形県山形市高木');
+ok($zip->set_number('9902347')->is_valid_number, '山形県山形市田吹');
 ok($zip->set_number('9902351')->is_valid_number, '山形県山形市鋳物町');
 ok($zip->set_number('9902352')->is_valid_number, '山形県山形市前明石');
 ok($zip->set_number('9902353')->is_valid_number, '山形県山形市明石堂');
